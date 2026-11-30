@@ -1,0 +1,13 @@
+# raw data and model weights are not redistributed
+data/
+weights/
+*.safetensors
+*.pt
+*.npz
+*.npy
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+logs/
+_view_*.png

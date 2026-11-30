@@ -1,0 +1,7 @@
+arm,subset,n,auroc,auroc_lo,auroc_hi
+colour_uncorrected,all_subjects,214,0.9992021276595744,0.9973773923444975,1.0
+colour_uncorrected,non_anemic_only,124,1.0,0.9999999999999999,1.0
+sclera_von_kries,all_subjects,214,1.0,0.9999999999999999,1.0
+sclera_von_kries,non_anemic_only,124,0.9988545246277205,0.9948342660352992,1.0
+sclera_ratio_only,all_subjects,214,0.9930851063829788,0.9838113769663402,0.9993618346424016
+sclera_ratio_only,non_anemic_only,124,0.9935089728904162,0.9777129010695188,1.0

@@ -1,0 +1,11 @@
+features,domain,n_features,n,events,non_events,limiting_class,events_per_variable
+age_sex,EDA-IT,2,120,23,97,23,11.5
+age_sex,EDA-IN,2,94,67,27,27,13.5
+colour,EDA-IT,47,120,23,97,23,0.489
+colour,EDA-IN,47,94,67,27,27,0.574
+colour+age_sex,EDA-IT,49,120,23,97,23,0.469
+colour+age_sex,EDA-IN,49,94,67,27,27,0.551
+dinov2,EDA-IT,384,120,23,97,23,0.06
+dinov2,EDA-IN,384,94,67,27,27,0.07
+dinov2+age_sex,EDA-IT,386,120,23,97,23,0.06
+dinov2+age_sex,EDA-IN,386,94,67,27,27,0.07

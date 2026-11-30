@@ -1,0 +1,49 @@
+Pre-specified RQ2 model (plan v1.2 item 7). One model, reported whatever it shows.
+Outcome: per-subject absolute Hb error under cross-site transfer (colour + logistic/ridge).
+Predictors standardised; cluster-robust SE by subject. Each subject appears once per transfer direction.
+n = 211 subject-direction records, 211 distinct subjects.
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             abs_hb_err   R-squared:                       0.022
+Model:                            OLS   Adj. R-squared:                 -0.016
+Method:                 Least Squares   F-statistic:                    0.7684
+Date:                Thu, 26 Nov 2026   Prob (F-statistic):              0.631
+Time:                        17:11:20   Log-Likelihood:                -342.76
+No. Observations:                 211   AIC:                             703.5
+Df Residuals:                     202   BIC:                             733.7
+Df Model:                           8                                         
+Covariance Type:              cluster                                         
+========================================================================================
+                           coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------------
+Intercept                2.0310      0.171     11.853      0.000       1.695       2.367
+C(target)[T.EDA-IT]     -0.2232      0.190     -1.176      0.240      -0.595       0.149
+blur_laplacian_var_z    -0.0637      0.068     -0.941      0.347      -0.196       0.069
+mean_L_z                 0.1142      0.136      0.842      0.400      -0.152       0.380
+roi_area_frac_z          0.0497      0.087      0.574      0.566      -0.120       0.219
+colour_cast_z           -0.0875      0.098     -0.889      0.374      -0.280       0.105
+glare_frac_z             0.0303      0.104      0.292      0.770      -0.173       0.234
+age_z                   -0.0698      0.113     -0.615      0.539      -0.292       0.153
+female                  -0.1383      0.197     -0.702      0.483      -0.524       0.248
+==============================================================================
+Omnibus:                       28.263   Durbin-Watson:                   1.868
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               36.367
+Skew:                           0.879   Prob(JB):                     1.27e-08
+Kurtosis:                       4.024   Cond. No.                         4.95
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+
+Standardised coefficients with 95% CI (g/dL of absolute error per 1 SD):
+                          0      1
+Intercept             1.695  2.367
+C(target)[T.EDA-IT]  -0.595  0.149
+blur_laplacian_var_z -0.196  0.069
+mean_L_z             -0.152  0.380
+roi_area_frac_z      -0.120  0.219
+colour_cast_z        -0.280  0.105
+glare_frac_z         -0.173  0.234
+age_z                -0.292  0.153
+female               -0.524  0.248

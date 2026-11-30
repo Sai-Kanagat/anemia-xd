@@ -1,0 +1,20 @@
+name: anemia-xd
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pytorch=2.*
+  - torchvision
+  - timm=1.0.*
+  - opencv
+  - scikit-learn=1.9.*
+  - scikit-image
+  - lightgbm
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - imagehash
+  - pyyaml
+  - requests
+  - tqdm

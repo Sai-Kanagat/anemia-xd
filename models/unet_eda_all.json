@@ -1,0 +1,10 @@
+{
+ "n_train": 212,
+ "input_hw": [
+  320,
+  240
+ ],
+ "epochs": 25,
+ "encoder": "resnet18.a1_in1k",
+ "note": "input = full photo rotated 90 deg clockwise, resized to 240x320 (WxH), ImageNet-normalised"
+}
